@@ -18,6 +18,10 @@
 	bottleExpAmount = 7
 	#If true, you can light torches and lanterns within the crafting inventory.
 	craftLight = true
+	#If true, replace torches, lanterns, etc. in loot tables with unlit versions.
+	replaceInLootTables = true
+	#Set to false to disable warning messages about optimizers breaking the campfire.
+	optimizerWarning = true
 
 #Oil Can Settings
 [oil_can]
@@ -56,7 +60,7 @@
 	# Range: > 1
 	defaultSoulTorchFuel = 48000
 	#Torches will become unlit when broken.
-	torchesExtinguishWhenBroken = true
+	torchesExtinguishWhenBroken = false
 	#Overrides torchesExtinguishWhenBroken. Torches will be fully expended when broken (burnt torch or stick).
 	torchesBurnWhenDropped = true
 	#0: Burnt torches drop as burnt torches
@@ -132,7 +136,7 @@
 
 #Campfire Settings
 [campfire]
-	#Whether campfires should be crafted as unlit/hardcore. Set this to false and use the placeHardcoreCampfire option instead if you need campfires for crafting recipes.
+	#Whether campfires should be crafted as unlit/hardcore.
 	craftHardcoreCampfire = true
 	#Max fuel that can be added to a campfire
 	# Default: 24000
