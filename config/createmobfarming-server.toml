@@ -1,0 +1,35 @@
+#Minimum mechanical damage before enchantments.
+# Default: 2.0
+# Range: 0.0 ~ 1000.0
+minimumDamage = 2.0
+#Maximum mechanical damage; interpreted as at least minimumDamage.
+# Default: 10.0
+# Range: 0.0 ~ 1000.0
+maximumDamage = 10.0
+#Added damage per block of blade-face travel per tick.
+# Default: 6.0
+# Range: 0.0 ~ 1000.0
+damageScale = 6.0
+# Default: 0.01
+# Range: 1.0E-4 ~ 8.0
+minimumActivationSpeed = 0.01
+#Per Blade, per target cooldown between attempted strikes.
+# Default: 5
+# Range: 1 ~ 1200
+hitCooldownTicks = 5
+# Default: 0.25
+# Range: 0.01 ~ 1.0
+collisionSampleSpacing = 0.25
+#Larger one-tick travel is a discontinuity and cannot strike.
+# Default: 8.0
+# Range: 0.25 ~ 64.0
+maximumSweepDistance = 8.0
+# Default: 32
+# Range: 4 ~ 256
+maximumSweepSamples = 32
+damagePlayers = true
+damageBosses = true
+#How far around a Critterport a mob is picked up from. Sorting still happens upstream.
+# Default: 1.0
+# Range: 0.0 ~ 4.0
+critterportIntakeRadius = 1.0
