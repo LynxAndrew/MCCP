@@ -1,3 +1,6 @@
+#Internal version of the config. DO NOT CHANGE.
+configVersion = "2.2.2"
+
 [General]
 	# Set to false to completely disable the stamina system
 	enableStamina = true
@@ -13,6 +16,8 @@
 	# Default: 0.4
 	# Range: 0.0 ~ 10.0
 	slowClimbSpeed = 0.4
+	# Enable the slow climb mechanic.
+	enableSlowClimb = true
 
 ["Recovery Settings"]
 	# Stamina recovered per tick
@@ -40,7 +45,7 @@
 	# Stamina drained per tick while sprinting. Set to 0.0 to disable. Set to negative to gain stamina
 	# Default: 0.15
 	# Range: -100.0 ~ 100.0
-	depletionSprint = 0.2
+	depletionSprint = 0.1
 	# Stamina drained per jump. Set to 0.0 to disable. Set to negative to gain stamina
 	# Default: 0.85
 	# Range: -100.0 ~ 100.0
@@ -61,18 +66,14 @@
 	# Default: 0.7
 	# Range: -100.0 ~ 100.0
 	depletionBlockPlace = 0.0
-	# Stamina drained per tick while swimming. Set to 0.0 to disable. Set to negative to gain stamina
+	# Stamina drained per tick while sprint-swimming. Set to 0.0 to disable. Set to negative to gain stamina
 	# Default: 0.05
 	# Range: -100.0 ~ 100.0
-	depletionSwim = 0.2
+	depletionSwim = 0.1
 	# Stamina drained per tick while climbing. Set to 0.0 to disable. Set to negative to gain stamina
 	# Default: 0.7
 	# Range: -100.0 ~ 100.0
 	depletionClimb = 0.1
-	# Ticks to disable an item if you run out of stamina while using it.
-	# Default: 120
-	# Range: 0 ~ 1200
-	itemInterruptionCooldown = 120
 
 [Combat]
 	# If true, the stamina drained per attack is modified by the weapon's weight.
@@ -112,6 +113,19 @@
 	# Default: 5.0
 	# Range: 1.0 ~ 100.0
 	missedAttackWeightMaxMultiplier = 10.0
+	# If true, missed attacks only drain stamina if holding a weapon or tool (Swords, Pickaxes, etc).
+	missedAttackRequiresWeapon = false
+	# Ticks to disable an item if you run out of stamina while using it. (Shields and stuff, NOT WEAPONS
+	# Default: 120
+	# Range: 0 ~ 1200
+	itemInterruptionCooldown = 120
+	#
+	# If true, attacking or missing an attack while out of stamina puts the weapon on cooldown.
+	enableAttackCooldownWhenExhausted = false
+	# Duration (in ticks) of the weapon cooldown when attacking while out of stamina (20 ticks = 1s).
+	# Default: 80
+	# Range: 0 ~ 12000
+	exhaustedAttackCooldownDuration = 80
 
 ["Fatigue & Limits"]
 	# Ticks spent in critical stamina (red zone) before fatigue penalty begins (180 ticks = 9s)
@@ -283,3 +297,47 @@
 		# Default: 0.05
 		# Range: 0.0 ~ 100.0
 		poisonDecayRate = 0.05
+
+["Water Mechanics"]
+	# Stamina drained per tick just for staying afloat (not touching the ground).
+	# Default: 0.015
+	# Range: 0.0 ~ 100.0
+	treadingWaterDrain = 0.015
+	# If true, players will sink and be unable to swim upwards when their stamina reaches 0.
+	sinkInWaterWhenExhausted = true
+	# How strong the downward pull is when exhausted in water (Negative value).
+	# Default: -0.005
+	# Range: -1.0 ~ 0.0
+	exhaustedWaterGravity = -0.005
+	# Extra air lost per tick when out of stamina underwater.
+	# Default: 1
+	# Range: 0 ~ 100
+	exhaustedAirDrain = 1
+
+[Enchantments]
+	#Set to false to completely disable the effects and acquisition of custom Peak Stamina enchantments.
+	enableEnchants = true
+	#Weight reduction multiplier for Lightweight I (e.g. 0.25 = 25% reduction)
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	lightweightLvl1 = 0.25
+	#Weight reduction multiplier for Lightweight II
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	lightweightLvl2 = 0.5
+	#Weight reduction multiplier for Lightweight III
+	# Default: 0.75
+	# Range: 0.0 ~ 1.0
+	lightweightLvl3 = 0.75
+	#Stamina cost reduction for Tireless I (e.g. 0.20 = 20% reduction)
+	# Default: 0.2
+	# Range: 0.0 ~ 1.0
+	tirelessLvl1 = 0.2
+	#Stamina cost reduction for Tireless II
+	# Default: 0.4
+	# Range: 0.0 ~ 1.0
+	tirelessLvl2 = 0.4
+	#Stamina cost reduction for Tireless III
+	# Default: 0.6
+	# Range: 0.0 ~ 1.0
+	tirelessLvl3 = 0.6
