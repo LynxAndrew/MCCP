@@ -19,10 +19,10 @@
 		[Limitations.Stamina.Least_Consumption]
 			# Default: 3
 			# Range: 0 ~ 10000
-			stamina_consumption_of_FastSwim = 6
+			stamina_consumption_of_FastSwim = 2
 			# Default: 2
 			# Range: 0 ~ 10000
-			stamina_consumption_of_FastRun = 4
+			stamina_consumption_of_FastRun = 1
 			# Default: 0
 			# Range: 0 ~ 10000
 			stamina_consumption_of_BreakfallReady = 0

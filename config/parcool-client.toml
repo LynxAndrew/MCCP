@@ -11,7 +11,7 @@
 	can_Dodge = true
 	can_FastRun = true
 	can_FastSwim = true
-	can_Flipping = true
+	can_Flipping = false
 	can_HangDown = true
 	can_HorizontalWallRun = true
 	can_JumpFromBar = true
@@ -64,7 +64,7 @@
 	#Enable custom animation of falling
 	enable_falling_animation = true
 	#Enable lean animation while FastRun
-	enable_lean_animation_fast_run = true
+	enable_lean_animation_fast_run = false
 	#Enable first-person-view animations
 	enable_fpv_animation = false
 	#Enable rotation of camera by Dodge
@@ -92,7 +92,7 @@
 		enable_DiveAnimationHostAnimator = true
 		enable_DiveIntoWaterAnimator = true
 		enable_DodgeAnimator = true
-		enable_FastRunningAnimator = true
+		enable_FastRunningAnimator = false
 		enable_FastSwimAnimator = true
 		enable_FlippingAnimator = true
 		enable_HideInBlockAnimator = true
@@ -130,17 +130,17 @@
 	#Allowed Values: PressKey, Toggle
 	cling-to-cliff_control = "PressKey"
 	#Enable double-tapping ctrl for Dodge
-	enable_double_tapping_for_dodge = true
+	enable_double_tapping_for_dodge = false
 	#Enable cooldown of wall jump
 	enable_wall_jump_cooldown = true
 	#Enable Crawl in air
-	enable_crawl_in_air = false
+	enable_crawl_in_air = true
 	#Enable Vault in air
 	enable_vault_in_air = true
 	#Enable getting off steps while doing dodge
 	can_get_off_steps_while_dodge = false
 	#Enable Roll when creative mode (experimental)
-	enable_roll_creative = true
+	enable_roll_creative = false
 	#Make Vault need Vault Key Pressed
 	vault_needs_key_pressed = false
 	#Make HideInBlock need player sneaking
@@ -240,6 +240,12 @@
 	enable_stamina_exhaustion_penalty = true
 
 	[Stamina.Consumption]
+		# Default: 2
+		# Range: 0 ~ 10000
+		stamina_consumption_of_FastRun = 1
+		# Default: 3
+		# Range: 0 ~ 10000
+		stamina_consumption_of_FastSwim = 2
 		# Default: 0
 		# Range: 0 ~ 10000
 		stamina_consumption_of_BreakfallReady = 0
@@ -270,12 +276,6 @@
 		# Default: 80
 		# Range: 0 ~ 10000
 		stamina_consumption_of_Dodge = 80
-		# Default: 2
-		# Range: 0 ~ 10000
-		stamina_consumption_of_FastRun = 2
-		# Default: 3
-		# Range: 0 ~ 10000
-		stamina_consumption_of_FastSwim = 3
 		# Default: 80
 		# Range: 0 ~ 10000
 		stamina_consumption_of_Flipping = 80
