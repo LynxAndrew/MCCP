@@ -1,14 +1,6 @@
 # Options related to enabling/disabling specific features
 # See the data packs to customize the temperature of specific blocks, liquids, armors, etc.
 [core]
-	# Whether the temperature system is enabled.
-	"Temperature Enabled" = true
-	# Whether the thirst system is enabled.
-	"Thirst Enabled" = true
-	# Whether the overhaul health system is enabled.
-	"Health Overhaul Enabled" = true
-	# Whether body members receive localized damages.
-	"Localized Body Damage Enabled" = true
 	# How the mod represents a challenge for the player.
 	# Accepted values are as follows:
 	#   PEACEFUL - Temperature doesn't harm the player and the hydration doesn't decrease.
@@ -17,7 +9,15 @@
 	#   HARD - Temperature and Thirst can kill the player.
 	# Any other value will default to HARD.
 	#Allowed Values: PEACEFUL, EASY, NORMAL, HARD
-	"Temperature Difficulty Mode" = "HARD"
+	"Temperature Difficulty Mode" = "EASY"
+	# Whether the temperature system is enabled.
+	"Temperature Enabled" = true
+	# Whether the thirst system is enabled.
+	"Thirst Enabled" = true
+	# Whether the overhaul health system is enabled.
+	"Health Overhaul Enabled" = true
+	# Whether body members receive localized damages.
+	"Localized Body Damage Enabled" = true
 
 	[core.advanced]
 		# How often player temperature, thirst, body damage and health is regularly synced between the client and server, in ticks.
@@ -60,10 +60,10 @@
 
 # Options related to the temperature system
 [temperature]
-	# If enabled, players will take damage from the effects of high temperature.
-	"Dangerous Heat Temperature Effects" = true
 	# If enabled, players will take damage from the effects of low temperature.
 	"Dangerous Cold Temperature Effects" = true
+	# If enabled, players will take damage from the effects of high temperature.
+	"Dangerous Heat Temperature Effects" = true
 	# Chance of the ferns to become a gold fern when grow mature.
 	# Default: 0.01
 	# Range: 0.0 ~ 2.0

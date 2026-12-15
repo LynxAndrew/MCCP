@@ -96,10 +96,10 @@
 	"Season Cards Fade Out In Ticks" = 20
 
 [thirst]
+	# Whether the Hydration Exhaustion is displayed or not (grey bar behind the hydration bar).
+	"Render the hydration exhaustion" = false
 	# Whether the Hydration Saturation is displayed or not.
 	"Render the hydration saturation" = true
-	# Whether the Hydration Exhaustion is displayed or not (grey bar behind the hydration bar).
-	"Render the hydration exhaustion" = true
 	# If enabled, player's vision will become blurry when running low on hydration.
 	"Low Hydration Effect" = true
 
