@@ -48,7 +48,7 @@ mouseSensitivity:0.5
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:false
-resourcePacks:["vanilla","mod_resources","file/Fancy Crops v1.3.zip","file/RAYs_3D_Ladders_v2.5.zip","file/RAYs_3D_Rails_v3.8.zip","file/FreshAnimations_v1.11.2_1.20+.zip","file/FA+Player-v1.1.zip","file/FA+All_Extensions-v1.10.2.zip","file/FA+Objects-v2.1.2.zip","file/FA+Emissive-v1.7.zip","file/FA+Creepers-v2.2.zip","file/FA+Spiders-v2.3.1.zip","file/FA+Details-v2.4.1.zip","file/FA+Classic_Horses-v1.5.zip","file/FA+Quivers-v2.3.1.zip","file/§9Bray\u0027s Zombie Overhaul FA v1.4.zip","file/§aDrodi\u0027s Slimes [V1.3].zip","file/§4Drodi\u0027s Slimes FA [V1.1].zip","file/§4Drodi\u0027s Blazes [V1.4.1].zip","file/§4Drodi\u0027s Blazes FA [V1.2].zip","file/§4Drodi\u0027s Illagers [v5.3.2].zip","file/§9Drodi\u0027s Illagers x FA [v5.2].zip","file/Recolourful Containers 3.1.4 (1.19.4+).zip","file/Os\u0027 Colorful Grasses (Tall).zip","file/cubic-sun-moon-v1.8.5.zip","file/§6No Enchant Glint 1.21.zip","file/LegacyCopperContinued-1.2.zip"]
+resourcePacks:["vanilla","serilum_mod_translations","mod/punchy:resourcepacks/punchy","trmtgtnh:wear_textures","mod_resources","file/Fancy Crops v1.3.zip","file/RAYs_3D_Ladders_v2.5.zip","file/RAYs_3D_Rails_v3.8.zip","file/FreshAnimations_v1.11.2_1.20+.zip","file/FA+Player-v1.1.zip","file/FA+All_Extensions-v1.10.2.zip","file/FA+Objects-v2.1.2.zip","file/FA+Emissive-v1.7.zip","file/FA+Creepers-v2.2.zip","file/FA+Spiders-v2.3.1.zip","file/FA+Details-v2.4.1.zip","file/FA+Classic_Horses-v1.5.zip","file/FA+Quivers-v2.3.1.zip","file/§9Bray\u0027s Zombie Overhaul FA v1.4.zip","file/§aDrodi\u0027s Slimes [V1.3].zip","file/§4Drodi\u0027s Slimes FA [V1.1].zip","file/§4Drodi\u0027s Blazes [V1.4.1].zip","file/§4Drodi\u0027s Blazes FA [V1.2].zip","file/§4Drodi\u0027s Illagers [v5.3.2].zip","file/§9Drodi\u0027s Illagers x FA [v5.2].zip","file/Recolourful Containers 3.1.4 (1.19.4+).zip","file/Os\u0027 Colorful Grasses (Tall).zip","file/cubic-sun-moon-v1.8.5.zip","file/§6No Enchant Glint 1.21.zip","file/LegacyCopperContinued-1.2.zip","tinyskeletons:dynamically_copied_skeleton_textures","moonlight:merged_pack"]
 incompatibleResourcePacks:["file/LegacyCopperContinued-1.2.zip"]
 lastServer:
 lang:ru_ru
@@ -126,8 +126,8 @@ key_iris.keybind.reload:key.keyboard.unknown
 key_iris.keybind.toggleShaders:key.keyboard.unknown
 key_iris.keybind.shaderPackSelection:key.keyboard.unknown
 key_iris.keybind.wireframe:key.keyboard.unknown
-key_key.keybindatlas.open_keyboard:key.keyboard.k
-key_key.keybindatlas.cycle_sets:key.keyboard.k:ALT
+key_key.keybindatlas.open_keyboard:key.keyboard.f10
+key_key.keybindatlas.cycle_sets:key.keyboard.unknown
 key_key.keybindatlas.open_controller:key.keyboard.unknown
 key_key.keybindatlas.cycle_controller_sets:key.keyboard.unknown
 key_key.toms_storage.open_terminal:key.keyboard.unknown
@@ -174,7 +174,7 @@ key_key.curios.open.desc:key.keyboard.unknown
 key_key.ftbteams.open_gui:key.keyboard.unknown
 key_key.ftbquests.quests:key.keyboard.unknown
 key_key.backpacked.open_backpack:key.keyboard.b
-key_key.backpacked.open_management:key.keyboard.unknown
+key_key.backpacked.open_management:key.keyboard.b:CONTROL
 key_inventorymanagement.keybind.position_edit.player:key.keyboard.unknown
 key_inventorymanagement.keybind.position_edit.container:key.keyboard.unknown
 key_inventorymanagement.keybind.sort.player:key.keyboard.unknown
@@ -200,7 +200,7 @@ key_dndesires.keyinfo.saw_active:key.keyboard.left.alt
 key_dndesires.keyinfo.drill_active:key.keyboard.left.alt
 key_key.createtree.open_tree:key.keyboard.i
 key_key.configured.open_mod_list:key.keyboard.unknown
-key_key.raws_visual_keybinder.open_screen:key.keyboard.f10
+key_key.raws_visual_keybinder.open_screen:key.keyboard.f10:CONTROL
 key_key.raws_visual_keybinder.switch_to_preset_1:key.keyboard.unknown
 key_key.raws_visual_keybinder.switch_to_preset_2:key.keyboard.unknown
 key_key.raws_visual_keybinder.switch_to_preset_3:key.keyboard.unknown
@@ -209,16 +209,22 @@ key_key.raws_visual_keybinder.switch_to_preset_5:key.keyboard.unknown
 key_key.create_sa.flying:key.keyboard.space
 key_key.create_sa.increase_reach:key.keyboard.up
 key_key.create_sa.decrease_reach:key.keyboard.down
-key_key.parcool.fast_move:key.keyboard.left.control
-key_key.parcool.crawl:key.keyboard.c
-key_key.parcool.hang:key.mouse.right
-key_key.parcool.slide_down:key.mouse.right
-key_key.parcool.dodge:key.keyboard.r
-key_key.parcool.breakfall:key.keyboard.r
-key_key.parcool.horizontal_wall_run:key.keyboard.r
-key_key.parcool.hide_in_block:key.keyboard.c
-key_key.parcool.open_setting_skilltree:key.keyboard.p:ALT
-key_key.parcool.enable:key.keyboard.p:CONTROL
+key_key.parcool.Enable:key.keyboard.f8:CONTROL
+key_key.parcool.Crawl:key.keyboard.c
+key_key.parcool.ClingToCliff:key.mouse.right
+key_key.parcool.Breakfall:key.keyboard.r
+key_key.parcool.FastRun:key.keyboard.left.shift
+key_key.parcool.Dodge:key.keyboard.r
+key_key.parcool.RideZipline:key.mouse.right
+key_key.parcool.WallSlide:key.mouse.right
+key_key.parcool.WallJump:key.keyboard.space
+key_key.parcool.Vault:key.mouse.right
+key_key.parcool.HorizontalWallRun:key.keyboard.r
+key_key.parcool.HideInBlock:key.keyboard.c
+key_key.parcool.openSetting:key.keyboard.f8
+key_key.parcool.QuickTurn:key.keyboard.unknown
+key_key.parcool.Flipping:key.keyboard.unknown
+key_key.parcool.HangDown:key.mouse.right
 key_key.shine.toggle:key.keyboard.unknown
 key_key.shine.editor:key.keyboard.unknown
 key_key.screenshot_viewer.open_screenshots_screen:key.keyboard.unknown
