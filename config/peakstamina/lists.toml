@@ -259,7 +259,7 @@ configVersion = "2.2.2"
 	# Note: Negative cost values will restore stamina instead of draining it.
 	# Note: Fast run and Fast swim costs are added onto the cost of regular sprinting and regular swimming.
 	# 
-	parCoolActionCosts = ["BreakfallReady;START;0.0", "CatLeap;START;2.0;CONTINUE;0.3", "ChargeJump;CONTINUE;0.2", "ClimbPoles;CONTINUE;0.3", "ClimbUp;START;2.0", "ClingToCliff;CONTINUE;0.5", "HideInBlock;START;1.0;CONTINUE;0.1", "Crawl;START;0.5;", "Dive;START;2.0", "Dodge;START;15.0", "FastRun;START;0.0;CONTINUE;0.3", "FastSwim;START;0.0;CONTINUE;0.3", "Flipping;START;2.0", "HangDown;CONTINUE;0.2", "HorizontalWallRun;CONTINUE;0.4", "JumpFromBar;START;5.0", "QuickTurn;START;2.0", "RideZipline;START;2.0;CONTINUE;0.2", "Roll;START;2.0", "SkyDive;START;0.0", "Slide;START;2.0;CONTINUE;0.2", "Tap;START;2.0", "Vault;START;3.0", "VerticalWallRun;CONTINUE;0.8", "WallJump;START;4.0", "WallSlide;CONTINUE;0.2"]
+	parCoolActionCosts = ["BreakfallReady;START;0.0", "CatLeap;START;2.0;CONTINUE;0.3", "ChargeJump;CONTINUE;0.2", "ClimbPoles;CONTINUE;0.3", "ClimbUp;START;2.0", "ClingToCliff;CONTINUE;0.5", "HideInBlock;START;1.0;CONTINUE;0.0", "Crawl;START;0.0;", "Dive;START;0.0", "Dodge;START;15.0", "FastRun;START;0.0;CONTINUE;0.2", "FastSwim;START;0.0;CONTINUE;0.2", "Flipping;START;2.0", "HangDown;CONTINUE;0.2", "HorizontalWallRun;CONTINUE;0.4", "JumpFromBar;START;5.0", "QuickTurn;START;2.0", "RideZipline;START;2.0;CONTINUE;0.2", "Roll;START;2.0", "SkyDive;START;0.0", "Slide;START;2.0;CONTINUE;0.2", "Tap;START;2.0", "Vault;START;3.0", "VerticalWallRun;CONTINUE;0.8", "WallJump;START;4.0", "WallSlide;CONTINUE;0.2"]
 
 ["Combat Roll Compatibility"]
 	# How much stamina a Combat Roll costs.
