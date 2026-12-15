@@ -23,7 +23,7 @@
 
 	[general.sorting]
 		#Sorting mode for inventory sorting
-		#Allowed Values: ALPHABETICAL, AMOUNT, MOD_ID
+		#Allowed Values: ALPHABETICAL, AMOUNT, MOD_ID, TYPE
 		sortingMode = "ALPHABETICAL"
 		#Enable automatic stack refilling when items are used up
 		autoRefillEnabled = true
