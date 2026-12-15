@@ -11,7 +11,7 @@
 	can_Dodge = true
 	can_FastRun = true
 	can_FastSwim = true
-	can_Flipping = false
+	can_Flipping = true
 	can_HangDown = true
 	can_HorizontalWallRun = true
 	can_JumpFromBar = true
@@ -64,7 +64,7 @@
 	#Enable custom animation of falling
 	enable_falling_animation = true
 	#Enable lean animation while FastRun
-	enable_lean_animation_fast_run = false
+	enable_lean_animation_fast_run = true
 	#Enable first-person-view animations
 	enable_fpv_animation = false
 	#Enable rotation of camera by Dodge
@@ -88,11 +88,11 @@
 		enable_ChargeJumpAnimator = true
 		enable_ClimbUpAnimator = true
 		enable_ClingToCliffAnimator = true
-		enable_CrawlAnimator = false
+		enable_CrawlAnimator = true
 		enable_DiveAnimationHostAnimator = true
 		enable_DiveIntoWaterAnimator = true
 		enable_DodgeAnimator = true
-		enable_FastRunningAnimator = false
+		enable_FastRunningAnimator = true
 		enable_FastSwimAnimator = true
 		enable_FlippingAnimator = true
 		enable_HideInBlockAnimator = true
@@ -119,7 +119,7 @@
 	crawl_control = "PressKey"
 	#Control of Flipping
 	#Allowed Values: PressRightAndLeft, TapMovementAndJump, PressFlippingKey
-	flip_control = "PressRightAndLeft"
+	flip_control = "TapMovementAndJump"
 	#Control of Horizontal Wall Run
 	#Allowed Values: PressKey, Auto
 	h-wall-run_control = "PressKey"
@@ -240,12 +240,6 @@
 	enable_stamina_exhaustion_penalty = true
 
 	[Stamina.Consumption]
-		# Default: 2
-		# Range: 0 ~ 10000
-		stamina_consumption_of_FastRun = 1
-		# Default: 3
-		# Range: 0 ~ 10000
-		stamina_consumption_of_FastSwim = 2
 		# Default: 0
 		# Range: 0 ~ 10000
 		stamina_consumption_of_BreakfallReady = 0
@@ -276,6 +270,12 @@
 		# Default: 80
 		# Range: 0 ~ 10000
 		stamina_consumption_of_Dodge = 80
+		# Default: 2
+		# Range: 0 ~ 10000
+		stamina_consumption_of_FastRun = 2
+		# Default: 3
+		# Range: 0 ~ 10000
+		stamina_consumption_of_FastSwim = 3
 		# Default: 80
 		# Range: 0 ~ 10000
 		stamina_consumption_of_Flipping = 80
