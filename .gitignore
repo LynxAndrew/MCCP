@@ -18,3 +18,11 @@
 
 /mods/.connector
 !options.txt
+
+# Local instance data: generated per instance, keep out of Git
+/config/resource_pack_menu/
+/config/sodium-fingerprint.json
+/config/voicechat/player-volumes.properties
+/config/voicechat/category-volumes.properties
+/config/voicechat/username-cache.json
+/config/ItemLocks/nodes/SP/
