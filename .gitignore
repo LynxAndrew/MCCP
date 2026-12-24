@@ -1,7 +1,6 @@
 *
 !/.gitignore
 
-
 !datapacks
 !mods
 !config
@@ -14,15 +13,29 @@
 !resourcepacks/**
 !shaderpacks/**
 
-
-
 /mods/.connector
-!options.txt
+!/options.txt
 
-# Local instance data: generated per instance, keep out of Git
-/config/resource_pack_menu/
+# Documentation and backup files
+/config/**/README.txt
+/config/**/*.bak
+
+# World-specific data
+/config/ItemLocks/nodes/
+/config/inventoryprofilesnext/*/
+!/config/inventoryprofilesnext/integrationHints/
+/config/inventoryprofilesnext/integrationHints/exampleIntegrationHints.json
+
+# Caches and automatically generated files
 /config/sodium-fingerprint.json
-/config/voicechat/player-volumes.properties
-/config/voicechat/category-volumes.properties
+/config/particull-discovered.json
+/config/wover/cached.json
+/config/shaderscompanion/bundled-pack.properties
 /config/voicechat/username-cache.json
-/config/ItemLocks/nodes/SP/
+/config/etf_warnings.json
+
+# Installation-specific permissions and consent settings
+/config/plplib.properties
+/config/**/*tunnelcraft*
+
+
