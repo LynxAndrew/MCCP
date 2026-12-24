@@ -11,13 +11,7 @@
     "persistOnRestart": true,
     "saveOnUpdate": true,
     "pinnedMods": [],
-    "recentMods": [
-      "overflowingbars",
-      "legendarysurvivaloverhaul",
-      "livingwind",
-      "betterdays",
-      "minecollapse"
-    ],
+    "recentMods": [],
     "scrollAmount": 0.0
   }
 }
