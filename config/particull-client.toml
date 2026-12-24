@@ -19,11 +19,11 @@
 	#Target FPS - below this, reduction kicks in. Auto-detected on first launch.
 	# Default: 60
 	# Range: 0 ~ 360
-	targetFps = 60
+	targetFps = 80
 	#Floor FPS - at this level, max reduction applies
 	# Default: 30
 	# Range: 0 ~ 360
-	floorFps = 30
+	floorFps = 45
 	#Min spawn probability at floor FPS
 	# Default: 0.15
 	# Range: 0.0 ~ 1.0
@@ -104,5 +104,5 @@
 [Compat]
 	#EMERGENCY: makes all mixins no-op (mod does nothing)
 	disableAllMixins = false
-	#Log every dropped particle (WARNING: extremely verbose)
+	#Log aggregate decision/drop counters at most once every 10 seconds
 	logDrops = false

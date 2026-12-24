@@ -1,0 +1,9 @@
+#Full safe-zone range around each campfire.
+#A value of 32 blocks hostile mob spawns up to 16 blocks away from the campfire on X, Y, and Z.
+# Default: 32
+# Range: 0 ~ 256
+range = 32
+#If true, newly placed campfires and soul campfires are unlit by default.
+unlitWhenPlaced = true
+#If true, only lit campfires and soul campfires create a safe zone.
+requireLitForSafeZone = true

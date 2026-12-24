@@ -2,6 +2,7 @@
   "extra_information_settings": {
     "local_time_config": {
       "show_local_time": false,
+      "use12_hour_format": false,
       "local_time_format": "HH:mm",
       "color": {
         "r": 255,

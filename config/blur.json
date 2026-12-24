@@ -4,8 +4,10 @@
   "blurBooks": true,
   "blurSigns": true,
   "blurCommandBlocks": true,
+  "blurDeathScreen": false,
   "blurTitleScreen": false,
   "darkenTitleScreen": false,
+  "reduceInGameBlur": false,
   "showScreenID": false,
   "forceEnabledScreens": [
     "dev.emi.emi.screen.RecipeScreen",
