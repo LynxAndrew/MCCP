@@ -1,3 +1,4 @@
+
 *
 !/.gitignore
 
@@ -34,8 +35,13 @@
 /config/voicechat/username-cache.json
 /config/etf_warnings.json
 
-# Installation-specific permissions and consent settings
-/config/plplib.properties
+# Telemetry consent
+/config/sodiumextrainformation/telemetry-config.json
+
+# TunnelCraft and plpLib instance-specific data
 /config/**/*tunnelcraft*
-
-
+/config/plplib*.properties
+/config/plplib-statistics/
+/config/plplib-server-statistics/
+/plplib-statistics/
+/plplib-server-statistics/
