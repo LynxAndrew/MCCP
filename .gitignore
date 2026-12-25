@@ -52,3 +52,5 @@ config/emf_compat.json
 config/modernfix-mixins.properties
 config/sodium-extra.properties
 config/sodium-mixins.properties
+config/resourcepackoverrides.json
+config/punchy/punchy_tuning.json
