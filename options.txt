@@ -155,6 +155,8 @@ key_key.punchy.inspect:key.keyboard.unknown
 key_key.immersiveoverlays.toggle:key.keyboard.unknown
 key_key.immersiveoverlays.settings:key.keyboard.unknown
 key_key.ponder.ponder:key.keyboard.w
+key_key.svvoicechanger.toggle:key.keyboard.f9:CONTROL
+key_key.svvoicechanger.open_studio:key.keyboard.unknown
 key_key.letyourfriendeating.open_config:key.keyboard.unknown
 key_treechop.key.toggle_chopping:key.keyboard.unknown
 key_treechop.key.cycle_sneak_behavior:key.keyboard.unknown
@@ -169,7 +171,7 @@ key_key.inventoryessentials.sort_inventory:key.keyboard.unknown
 key_key.inventoryessentials.restock_container:key.keyboard.unknown
 key_key.inventoryessentials.restock_inventory:key.keyboard.unknown
 key_key.inventoryessentials.dump_to_container:key.keyboard.unknown
-key_key.goblins_tyranny.jump_boost:key.keyboard.g
+key_key.goblins_tyranny.jump_boost:key.keyboard.space:CONTROL
 key_key.key_left:key.keyboard.unknown
 key_key.key_right:key.keyboard.unknown
 key_key.ktnilcks.lock.toggle.hold:key.keyboard.c
@@ -183,8 +185,8 @@ key_key.ftbteams.open_gui:key.keyboard.unknown
 key_key.ftbquests.quests:key.keyboard.unknown
 key_key.backpacked.open_backpack:key.keyboard.b
 key_key.backpacked.open_management:key.keyboard.b:CONTROL
-key_inventorymanagement.keybind.position_edit.player:key.keyboard.k
-key_inventorymanagement.keybind.position_edit.container:key.keyboard.l
+key_inventorymanagement.keybind.position_edit.player:key.keyboard.unknown
+key_inventorymanagement.keybind.position_edit.container:key.keyboard.unknown
 key_inventorymanagement.keybind.sort.player:key.keyboard.unknown
 key_inventorymanagement.keybind.sort.container:key.keyboard.unknown
 key_inventorymanagement.keybind.transfer.to_container:key.keyboard.unknown
