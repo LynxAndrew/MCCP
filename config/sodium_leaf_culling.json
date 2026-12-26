@@ -1,4 +1,4 @@
 {
   "_comment": "quality: NONE, HOLLOW, SOLID or SOLID_AGGRESSIVE",
-  "quality": "NONE"
+  "quality": "HOLLOW"
 }

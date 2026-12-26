@@ -1,7 +1,7 @@
 {
   "configVersion": 9,
   "safeMode": true,
-  "renderNametagsThroughWalls": true,
+  "renderNametagsThroughWalls": false,
   "blockEntityWhitelist": [
     "create:rope_pulley",
     "botania:flame_ring",
@@ -16,7 +16,7 @@
     "drg_flares:drg_flares",
     "quark:soul_bead"
   ],
-  "tracingDistance": 128,
+  "tracingDistance": 96,
   "debugMode": false,
   "sleepDelay": 10,
   "hitboxLimit": 50,

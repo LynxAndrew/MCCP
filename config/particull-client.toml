@@ -23,11 +23,11 @@
 	#Floor FPS - at this level, max reduction applies
 	# Default: 30
 	# Range: 0 ~ 360
-	floorFps = 45
+	floorFps = 60
 	#Min spawn probability at floor FPS
 	# Default: 0.15
 	# Range: 0.0 ~ 1.0
-	minProbability = 0.15
+	minProbability = 0.10
 	#EMA smoothing tau in ms (higher = smoother, slower)
 	# Default: 450
 	# Range: 50 ~ 5000
