@@ -50,7 +50,7 @@ highContrast:false
 narratorHotkey:false
 resourcePacks:["vanilla","serilum_mod_translations","trmtgtnh:wear_textures","mod_resources","mod/pneumaticcraft:fusion_integration","mod/punchy:resourcepacks/punchy","mod/minecraft_cursor:resourcepacks/cursors_extended","file/Fancy Crops v1.3.zip","file/cubic-sun-moon-v1.8.5.zip","moonlight:merged_pack","mod/continuity:resourcepacks/glass_pane_culling_fix","mod/continuity:resourcepacks/default","mod/simplylight:optional_fullblock_ctm","file/§6No Enchant Glint 1.21.zip","tinyskeletons:dynamically_copied_skeleton_textures","file/Os\u0027 Colorful Grasses (Tall).zip","mod/farm_and_charm:vanilla_blend","file/Fresh HUD 1.0.2.zip","file/Recolourful Containers 3.1.4 (1.19.4+).zip","file/§eGuardian better font§0_§8§0.zip","file/RAYs_3D_Ladders_v2.5.zip","file/RAYs_3D_Rails_v3.8.zip","vanillabackport:freshly_animated","vanillabackport:backported_ost","file/FreshAnimations_v1.11.2_1.20+.zip","file/FA+Player-v1.1.zip","file/FA+All_Extensions-v1.10.2.zip","file/FA+Objects-v2.1.2.zip","file/FA+Emissive-v1.7.zip","file/FA+Creepers-v2.2.zip","file/FA+Spiders-v2.3.1.zip","file/FA+Details-v2.4.1.zip","file/FA+Classic_Horses-v1.5.zip","file/FA+Quivers-v2.3.1.zip","file/§6Bray\u0027s Zombie Overhaul v1.4.zip","file/§9Bray\u0027s Zombie Overhaul FA v1.4.zip","file/creepers-refreshed-v1.0.zip","file/creepers-refreshed-fa-v1.0.zip","file/§4Drodi\u0027s Slimes FA [V1.1].zip","file/§4Drodi\u0027s Blazes FA [V1.2].zip","file/§9Drodi\u0027s Illagers x FA [v5.2].zip","file/Drodis-Illagers-FA-Ravager-Fix-Addon.zip","file/§2Drodi\u0027s Villagers FA [V2.8].zip","file/Drodi\u0027s Villagers x FA - Fix Add-on.zip","file/More_Piglins_FA_v1.2.1.zip","file/lanostry_foxes.zip","file/Fresh Lanostry Foxes.zip","file/§eRTF+ v.2.7.0§0_§8§0.zip","black_icons"]
 incompatibleResourcePacks:["file/lanostry_foxes.zip","file/Fresh Lanostry Foxes.zip"]
-lastServer:
+lastServer:plpx-bqdu4p
 lang:ru_ru
 chatVisibility:0
 chatOpacity:1.0
@@ -162,15 +162,15 @@ key_treechop.key.toggle_chopping:key.keyboard.unknown
 key_treechop.key.cycle_sneak_behavior:key.keyboard.unknown
 key_treechop.key.open_settings_overlay:key.keyboard.unknown
 key_key.inventoryessentials.single_transfer:key.mouse.left:CONTROL
+key_key.trashslot.toggle:key.keyboard.t
+key_key.trashslot.toggle_lock:key.keyboard.unknown
+key_key.trashslot.delete:key.keyboard.x
+key_key.trashslot.delete_all:key.keyboard.x:SHIFT
 key_key.inventoryessentials.screen_bulk_drop:key.mouse.left:SHIFT
 key_key.inventoryessentials.sort_inventory:key.keyboard.unknown
 key_key.inventoryessentials.restock_container:key.keyboard.unknown
 key_key.inventoryessentials.restock_inventory:key.keyboard.unknown
 key_key.inventoryessentials.dump_to_container:key.keyboard.unknown
-key_key.trashslot.toggle:key.keyboard.t
-key_key.trashslot.toggle_lock:key.keyboard.unknown
-key_key.trashslot.delete:key.keyboard.x
-key_key.trashslot.delete_all:key.keyboard.x:SHIFT
 key_key.goblins_tyranny.jump_boost:key.keyboard.space:CONTROL
 key_key.key_left:key.keyboard.unknown
 key_key.key_right:key.keyboard.unknown
